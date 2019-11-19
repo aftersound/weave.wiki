@@ -19,6 +19,6 @@ Contents
     - [Manage Schema Libraries]()
     - [Manage Batch App Configs](https://github.com/aftersound/weave/wiki/Manage-Batch-App-Configs)
     - [Manage Security Assets]()
-    - [Manage Job Specs]()
+    - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Make Service Requests
 - Run Declarative Jobs
