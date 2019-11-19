@@ -1,4 +1,4 @@
-This wiki documents how to manage schema libraries using built-in administration management services, simply focuses on how to do it on single Weave instance at http://localhost:8080.
+This wiki documents how to manage service schema libraries using built-in administration management services, simply focuses on how to do it on single Weave instance at http://localhost:8080.
 
 A service schema library
 - typically contains only POJO classes
@@ -6,14 +6,16 @@ A service schema library
 
 Schema libraries are expected to be hosted on repository, typically Maven repository. So let's assume there is a Sonatype Nexus Repository at http://localhost:8081/nexus which has service extension libraries.
 
-## Install a schema library
+Note, install/uninstall service schema libraries will require Weave instance restart to make the change effective.
+
+## Install a service schema library
 
 **target extension library**  
 groupId: io.aftersound.weave
 artifactId: weave-schema-sample
 version: 0.0.1-SNAPSHOT
 
-Following service request will make schema library available on Nexus repository installed on Weave instance.
+Following service request will install target service schema library on Weave instance if it's not already installed.
 
 ```html
 http://localhost:8080/admin/service/schema/install?repository=maven://localhost:8081/nexus/content/repositories/snapshots/&groupId=io.aftersound.weave&artifactId=weave-schema-sample&version=0.0.1-SNAPSHOT
@@ -39,7 +41,7 @@ The service also supports 3 optional query parameters for filtering.
 - artifactId: weave-schema-sample  
 - version: 0.0.1-SNAPSHOT  
 
-Following service request will uninstall target schema library from Weave instance.
+Following service request will uninstall target service schema library from Weave instance.
 
 ```html
 http://localhost:8080/admin/service/schema/uninstall?groupId=io.aftersound.weave&artifactId=weave-schema-library&version=0.0.1-SNAPSHOT
