@@ -8,7 +8,7 @@ Contents
     - [Manage Service Metadata](https://github.com/aftersound/weave/wiki/Manage-Service-Metadata)
     - [Discover Services]()
   - Batch Job Management
-    - [Manage Batch Extensions]()
+    - [Manage Batch Extensions](https://github.com/aftersound/weave/wiki/Manage-Batch-Extensions)
     - [Manage Schema Libraries]()
     - [Manage Batch App Configs]()
     - [Manage Security Assets]()
