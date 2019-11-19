@@ -18,7 +18,8 @@ Contents
     - [Manage Batch Extensions](https://github.com/aftersound/weave/wiki/Manage-Batch-Extensions)
     - [Manage Schema Libraries]()
     - [Manage Batch App Configs](https://github.com/aftersound/weave/wiki/Manage-Batch-App-Configs)
-    - [Manage Security Assets]()
+    - [Manage Security Assets](https://github.com/aftersound/weave/wiki/Manage-Security-Assets)
+      - [Manage Keytab and krb5conf](https://github.com/aftersound/weave/wiki/Manage-Keytab-Krb5conf)
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Make Service Requests
 - Run Declarative Jobs
