@@ -12,6 +12,7 @@ Contents
   - Service Management
     - [Manage Service Extensions](https://github.com/aftersound/weave/wiki/Manage-Service-Extensions)
     - [Manage Schema Libraries](https://github.com/aftersound/weave/wiki/Manage-Service-Schema-Libraries)
+    - [Manage Data Client Config](https://github.com/aftersound/weave/wiki/Manage-Data-Client-Config)
     - [Manage Service Metadata](https://github.com/aftersound/weave/wiki/Manage-Service-Metadata)
     - [Discover Services](https://github.com/aftersound/weave/wiki/Discover-Services)
   - Batch Job Management
