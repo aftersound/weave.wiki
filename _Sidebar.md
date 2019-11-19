@@ -20,6 +20,7 @@ Contents
     - [Manage Batch App Configs](https://github.com/aftersound/weave/wiki/Manage-Batch-App-Configs)
     - [Manage Security Assets](https://github.com/aftersound/weave/wiki/Manage-Security-Assets)
       - [Manage Keytab and krb5conf](https://github.com/aftersound/weave/wiki/Manage-Keytab-Krb5conf)
+      - [Manage Kerberos Ticket Cache](https://github.com/aftersound/weave/wiki/Manage-Kerberos-Ticket-Cache)
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Make Service Requests
 - Run Declarative Jobs
