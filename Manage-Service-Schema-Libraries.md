@@ -6,7 +6,8 @@ A service schema library
 
 Schema libraries are expected to be hosted on repository, typically Maven repository. So let's assume there is a Sonatype Nexus Repository at http://localhost:8081/nexus which has service extension libraries.
 
-Note, install/uninstall service schema libraries will require Weave instance restart to make the change effective.
+**Note**  
+Install/uninstall service schema libraries will require Weave instance restart to make the change effective.
 
 ## Install a service schema library
 
