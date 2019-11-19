@@ -5,9 +5,9 @@ Service extension libraries are expected to be hosted on repository, typically M
 ## Install a service extension
 
 **target extension library**  
-groupId: io.aftersound.weave
-artifactId: weave-security-demo
-version: 0.0.1-SNAPSHOT
+- groupId: io.aftersound.weave
+- artifactId: weave-security-demo
+- version: 0.0.1-SNAPSHOT
 
 Following service request will make extension library available on Nexus repository installed on Weave instance.
 
