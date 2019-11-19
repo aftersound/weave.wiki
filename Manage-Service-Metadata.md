@@ -7,7 +7,7 @@ Managing service metadata is effectively managing micro-service virtualization.
 Following sample service request will create a service metadata if no existing one have the same id.
 
 ```html
-POST: http://localhost:8080/admin/service-metadata/create
+POST: http://localhost:8080/admin/service/metadata/create
 ```
 
 ```json
@@ -119,7 +119,7 @@ http://localhost:8080/echo
 Following service request will list service metadata available on Weave instance.
 
 ```html
-http://localhost:8080/admin/service-metadata/list
+http://localhost:8080/admin/service/metadata/list
 ```
 
 ## Update a service metadata
@@ -127,7 +127,7 @@ http://localhost:8080/admin/service-metadata/list
 Following service request will update an existing service metadata on Weave instance. This will effectively update  corresponding virtualized micro-service.
 
 ```html
-PUT: http://localhost:8080/admin/service-metadata/update
+PUT: http://localhost:8080/admin/service/metadata/update
 ```
 
 ```json
@@ -242,5 +242,5 @@ PUT: http://localhost:8080/admin/service-metadata/update
 Following service request will delete an existing service metadata on Weave instance. This will effectively destroy corresponding virtualized micro-service.
 
 ```html
-DELETE: http://localhost:8080/admin/service-metadata/delete?id=/echo
+DELETE: http://localhost:8080/admin/service/metadata/delete?id=/echo
 ```
