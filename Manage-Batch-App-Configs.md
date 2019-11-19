@@ -18,7 +18,7 @@ BODY
   "config": {
     "springDataSourceConfig": {
       "spring.datasource.driver-class-name": "org.mariadb.jdbc.Driver",
-      "spring.datasource.url": "jdbc:mysql://10.224.61.195:3306/springcloud",
+      "spring.datasource.url": "jdbc:mysql://10.10.22.1:3306/springcloud",
       "spring.datasource.username": "root",
       "spring.datasource.password": "password"
     },
