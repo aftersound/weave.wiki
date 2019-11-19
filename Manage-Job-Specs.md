@@ -58,6 +58,8 @@ http://localhost:8080/admin/job-spec/list
 
 Following sample service request will update an existing job spec on Weave instance. 
 
+Note, updating a job spec won't affect a running job associated with the job spec.
+
 ```html
 PUT: http://localhost:8080/admin/job-spec/update
 ```
@@ -104,6 +106,8 @@ PUT: http://localhost:8080/admin/job-spec/update
 ## Delete a job spec
 
 Following sample service request will delete an existing job spec on Weave instance.
+
+Note, deleting a job spec won't affect a running job associated with the job spec, job will continue run until it ends.
 
 ```html
 DELETE: http://localhost:8080/admin/job-spec/delete?id=ft-pilot
