@@ -6,7 +6,7 @@ A batch schema library
 
 Schema libraries are expected to be hosted on repository, typically Maven repository. So let's assume there is a Sonatype Nexus Repository at http://localhost:8081/nexus which has service extension libraries.
 
-## Install a schema library
+## Install a batch schema library
 
 **target extension library**  
 groupId: io.aftersound.weave
