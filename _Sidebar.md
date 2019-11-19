@@ -16,7 +16,7 @@ Contents
   - Batch Job Management
     - [Manage Batch Extensions](https://github.com/aftersound/weave/wiki/Manage-Batch-Extensions)
     - [Manage Schema Libraries]()
-    - [Manage Batch App Configs]()
+    - [Manage Batch App Configs](https://github.com/aftersound/weave/wiki/Manage-Batch-App-Configs)
     - [Manage Security Assets]()
     - [Manage Job Specs]()
 - Make Service Requests
