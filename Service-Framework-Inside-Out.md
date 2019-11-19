@@ -1,0 +1,1 @@
+[Micro-service Virtualization over CAP - closer look](https://aftersound.github.io/weave/micro-service-virtualization-over-cap-closer-look)
