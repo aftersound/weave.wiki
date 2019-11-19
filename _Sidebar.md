@@ -8,6 +8,7 @@ Contents
     - Batch Framework Inside Out
     - [Run a Job](https://github.com/aftersound/weave/wiki/Run-a-Job)
 - Administration Management
+  - [About Management Functionalities](https://github.com/aftersound/weave/wiki/About-Management-Functionalities)
   - Service Management
     - [Manage Service Extensions](https://github.com/aftersound/weave/wiki/Manage-Service-Extensions)
     - [Manage Schema Libraries](https://github.com/aftersound/weave/wiki/Manage-Schema-Libraries)
