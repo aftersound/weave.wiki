@@ -3,7 +3,7 @@ Contents
 - [Home](https://github.com/aftersound/weave/wiki)
 - Frameworks
   - Service Framework
-    - Service Framework Inside Out
+    - [Service Framework Inside Out](https://github.com/aftersound/weave/wiki/Service-Framework-Inside-Out)
   - Batch Framework
     - Batch Framework Inside Out
     - [Run a Job](https://github.com/aftersound/weave/wiki/Run-a-Job)
