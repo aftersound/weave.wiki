@@ -57,6 +57,9 @@ CouchbaseServiceExecutor
 }
 ```
 
-- byKey.keyTemplate, MVEL template for Couchbase document key
-- byKey.schemaSelector, MVEL template for schema selector, which is used to determine schema, which in turn used to deserialize data read from Couchbase with document key
-- byKey.schemas, data schemas, each with an identifier 
+- byKey.keyTemplate  
+[MVEL](http://mvel.documentnode.com/) template for Couchbase document key
+- byKey.schemaSelector  
+[MVEL](http://mvel.documentnode.com/) template for schema selector, which is used to determine id of schema, which in turn will be used to deserialize data read from Couchbase with document key
+- byKey.schemas  
+data schemas, each with an identifier 
