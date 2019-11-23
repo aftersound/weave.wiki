@@ -23,5 +23,8 @@ Contents
       - [Manage Keytab and krb5conf](https://github.com/aftersound/weave/wiki/Manage-Keytab-Krb5conf)
       - [Manage Kerberos Ticket Cache](https://github.com/aftersound/weave/wiki/Manage-Kerberos-Ticket-Cache)
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
-- Make Service Requests
-- Run Declarative Jobs
+- Development Guide
+  - [IntelliJ Development Environment](https://github.com/aftersound/weave/wiki/IntelliJ-Development-Environment)
+- Extensions
+  - ServiceExecutor
+    - [CouchbaseServiceExecutor](https://github.com/aftersound/weave/wiki/CouchbaseServiceExecutor)
