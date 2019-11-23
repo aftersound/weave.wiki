@@ -1,10 +1,9 @@
 ### CouchbaseServiceExecutor
-#### Norminal Type Name
-Couchbase
-#### Control Type
-CouchbaseExecutionControl
-#### Actor Type
-CouchbaseServiceExecutor
+#### Overview
+| Nominal Type Name | Source | Library |
+|-------------------|--------------|------------|
+|Couchbase|[Source](https://github.com/aftersound/weave-managed-extensions/blob/master/weave-service-extensions/weave-service-couchbase)|[Library]()|
+
 #### Execution Control JSON Examples
 **1.Read data by lookup key**
 
