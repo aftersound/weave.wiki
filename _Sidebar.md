@@ -26,5 +26,4 @@ Contents
       - [Manage Kerberos Ticket Cache](https://github.com/aftersound/weave/wiki/Manage-Kerberos-Ticket-Cache)
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Extensions
-  - ServiceExecutor
-    - [CouchbaseServiceExecutor](https://github.com/aftersound/weave/wiki/CouchbaseServiceExecutor)
+  - [Service Executor Components](https://github.com/aftersound/weave/wiki/ServiceExecutorComponents)
