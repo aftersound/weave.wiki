@@ -38,7 +38,7 @@ Such as Postman
 
 ### 2. Service: **/beer-sample/beer**
 
-- try following service request  
+- try following service request and it's expected to return error response as below
 
 ```html
 http://localhost:8080/beer-sample/beer?id=21st_amendment_brewery_cafe-21a_ipa
@@ -117,3 +117,72 @@ POST: http://localhost:8080/admin/service/metadata/create
 }
 ```
 
+- try the same service request again and it's expected to return a different error response. Reason is the virtualized micro-service tries to access Couchbase bucket with id **cluster.test.beer-sample** but it's not there.
+
+```html
+http://localhost:8080/beer-sample/beer?id=21st_amendment_brewery_cafe-21a_ipa
+```
+
+```json
+{
+    "messages": [
+        {
+            "id": 500,
+            "severity": "ERROR",
+            "category": "SERVICE",
+            "message": "Internal service error"
+        }
+    ]
+}
+```
+
+- create needed data client configs to make Weave instance to create data client connects to target Couchbase cluster set up minutes ago. **Assume** your computer IP address is **192.168.1.150**
+
+```html
+POST: http://localhost:8080/admin/service/data-client-config/create
+```
+
+```json
+{
+  "type": "CouchbaseCluster",
+  "id": "cluster.test",
+  "options": {
+    "nodes": "192.168.1.150",
+    "username": "user",
+    "password": "password"
+  }
+}
+```
+
+```json
+{
+  "type": "CouchbaseBucket",
+  "id": "cluster.test.beer-sample",
+  "options": {
+    "clusterId": "cluster.test",
+    "bucket": "beer-sample"
+  }
+}
+```
+
+- try the same service request again and it's expected to return a meaningful response as below
+
+```html
+http://localhost:8080/beer-sample/beer?id=21st_amendment_brewery_cafe-21a_ipa
+```
+
+```json
+{
+    "abv": 7,
+    "brewery_id": "21st_amendment_brewery_cafe",
+    "category": "North American Ale",
+    "description": "Deep golden color. Citrus and piney hop aromas. Assertive malt backbone supporting the overwhelming bitterness. Dry hopped in the fermenter with four types of hops giving an explosive hop aroma. Many refer to this IPA as Nectar of the Gods. Judge for yourself. Now Available in Cans!",
+    "ibu": 0,
+    "name": "21A IPA",
+    "srm": 0,
+    "style": "American-Style India Pale Ale",
+    "type": "beer",
+    "upc": 0,
+    "updated": "2010-07-22 20:00:20"
+}
+```
