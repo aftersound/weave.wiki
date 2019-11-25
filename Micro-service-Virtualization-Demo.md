@@ -1,4 +1,4 @@
-A demo session on **Micro-service Virtualization in Weave** was held on 11/22/2019 and its compact version of screen recording video is available at [Youtube](https://youtu.be/XYxNy8CTyGk), which doesn't have sound. The video runs about 5 minutes.
+A demo session on **Micro-service Virtualization in Weave** was held on 11/22/2019 and its compact version of screen recording video, which runs about 5 minutes, is available at [Youtube](https://youtu.be/XYxNy8CTyGk), which doesn't have sound.
 
 This wiki describes the steps involved in the demo. 
 
