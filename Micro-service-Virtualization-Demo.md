@@ -1,5 +1,9 @@
+A demo session on **Micro-service Virtualization in Weave** was held on 11/22/2019 and its screen recording video is available at [Youtube](https://youtu.be/XYxNy8CTyGk). Unfortunately, it doesn't capture the sound. This wiki describes the steps involved in the demo. 
+
 ### 1. Preparation
 #### 1.1. Setup Docker environment in your computer
+Free free to skip if your computer already has Docker installed.
+
 - install Docker Desktop on your computer
 
 - Sign up Docker Hub at http://hub.docker.com/signup
@@ -13,7 +17,8 @@ docker login
 #### 1.2. Setup Couchbase Cluster in your computer
 - start a Couchbase Docker container
 ```shell
-docker run -d --name db -p 8091-8094:8091-8094 -p 11210:11210 couchbase
+docker pull couchbase:latest
+docker run -d --name db -p 8091-8094:8091-8094 -p 11210:11210 couchbase:latest
 ```
 
 - access Couchbase admin console from browser
@@ -29,12 +34,19 @@ https://localhost:8091
 - add New User: **user**/**password**, and grant the user full accesses to bucket： **beer-sample**
 
 #### 1.3. Start a Weave Docker container
+
+[Weave Docker image](https://hub.docker.com/r/aftersound/weave):bundled-0.0.1-SNAPSHOT has bundled all extension components needed for the demos.
+
 ```shell
 docker container run -it -p 8080:8080 aftersound/weave:bundled-0.0.1-SNAPSHOT --name weave-bundled
 ```
 
 #### 1.4. Pick a RESTful Client
 Such as Postman
+
+#### 1.5. Get a bit familiar with involved extension components
+- [{Endpoint,CouchbaseClusterFactory,Cluster} and {Endpoint,CouchbaseBucketFactory,Bucket}](https://github.com/aftersound/weave-managed-extensions/tree/master/weave-service-extensions/weave-service-couchbase)
+- [{CouchbaseExecutionControl,CouchbaseServiceExecutor,Response}](https://github.com/aftersound/weave-managed-extensions/tree/master/weave-service-extensions/weave-service-couchbase)
 
 ### 2. Demos
 
@@ -573,3 +585,6 @@ http://localhost:8080/beer-sample/beer/21st_amendment_brewery_cafe-21a_ipa
 
 - fourth service at **/beer-sample/{type}/{id}** is virtualized/realized
 
+### 3.QA
+Hope you enjoy the demos.
+ 
