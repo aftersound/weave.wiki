@@ -38,7 +38,7 @@ Such as Postman
 
 ### 2. Service: **/beer-sample/beer**
 
-- try following service request and it's expected to return error response as below
+- try following service request and it's expected to return error response as below simply because no such service exists
 
 ```html
 http://localhost:8080/beer-sample/beer?id=21st_amendment_brewery_cafe-21a_ipa
@@ -186,3 +186,121 @@ http://localhost:8080/beer-sample/beer?id=21st_amendment_brewery_cafe-21a_ipa
     "updated": "2010-07-22 20:00:20"
 }
 ```
+
+- first service at **/beer-sample/beer** is virtualized/realized
+
+### 3. Service: **/beer-sample/brewery**
+
+- try following service request and it's expected to return error response as below simply because no such service exists
+
+```html
+http://localhost:8080/beer-sample/brewery?id=21st_amendment_brewery_cafe
+```
+
+```json
+{
+    "messages": [
+        {
+            "id": 101,
+            "severity": "ERROR",
+            "category": "REQUEST",
+            "message": "Resource at path /beer-sample/brewery is not available"
+        }
+    ]
+}
+```
+
+- create service **/beer-sample/brewery**
+
+```html
+POST: http://localhost:8080/admin/service/metadata/create
+```
+
+```json
+{
+  "path": "/beer-sample/brewery",
+  "paramFields": [
+    {
+      "name": "p1",
+      "valueType": "String",
+      "type": "Path",
+      "multiValued": false,
+      "constraint": {
+        "type": "Required"
+      }
+    },
+    {
+      "name": "p2",
+      "valueType": "String",
+      "type": "Path",
+      "multiValued": false,
+      "constraint": {
+        "type": "Required"
+      }
+    },
+    {
+      "name": "id",
+      "valueType": "String",
+      "type": "Query",
+      "multiValued": false,
+      "constraint": {
+        "type": "Required"
+      }
+    }
+  ],
+  "executionControl": {
+    "type": "Couchbase",
+    "repository": {
+      "id": "cluster.test.beer-sample",
+      "getControl": {
+        "timeout": 50
+      }
+    },
+    "byKey": {
+      "keyTemplate": "@{id}",
+      "schemaSelector": "brewery",
+      "schemas": {
+        "brewery": {
+          "format": "JSON",
+          "schema": "io.aftersound.weave.schema.samples.Brewery"
+        }
+      }
+    }
+  }
+}
+```
+
+- try the same service request again and it's expected to return a meaningful response as below
+
+```html
+http://localhost:8080/beer-sample/brewery?id=21st_amendment_brewery_cafe
+```
+
+```json
+{
+    "address": [
+        "563 Second Street"
+    ],
+    "city": "San Francisco",
+    "code": "94107",
+    "country": "United States",
+    "description": "The 21st Amendment Brewery offers a variety of award winning house made brews and American grilled cuisine in a comfortable loft like setting. Join us before and after Giants baseball games in our outdoor beer garden. A great location for functions and parties in our semi-private Brewers Loft. See you soon at the 21A!",
+    "geo": {
+        "accuracy": "ROOFTOP",
+        "lat": 37.7825,
+        "lon": -122.393
+    },
+    "name": "21st Amendment Brewery Cafe",
+    "phone": "1-415-369-0900",
+    "state": "California",
+    "type": "brewery",
+    "updated": "2010-10-24 13:54:07",
+    "website": "http://www.21st-amendment.com/"
+}
+```
+
+- second service at **/beer-sample/beer** is virtualized/realized
+
+### 4. Service: **/beer-sample/brewery/{brewery}/beer/{beer}**
+
+
