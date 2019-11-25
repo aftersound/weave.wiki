@@ -27,3 +27,5 @@ Contents
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Extensions
   - [Service Executor Components](https://github.com/aftersound/weave/wiki/ServiceExecutorComponents)
+- [Micro-service Virtualization Demo](https://github.com/aftersound/weave/wiki/Micro-service-Virtualization-Demo)
+
