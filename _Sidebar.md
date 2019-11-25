@@ -26,6 +26,7 @@ Contents
       - [Manage Kerberos Ticket Cache](https://github.com/aftersound/weave/wiki/Manage-Kerberos-Ticket-Cache)
     - [Manage Job Specs](https://github.com/aftersound/weave/wiki/Manage-Job-Specs)
 - Extensions
+  - [Data Client Factory Components](https://github.com/aftersound/weave/wiki/Data-Client-Factory-Components)
   - [Service Executor Components](https://github.com/aftersound/weave/wiki/Service-Executor-Components)
 - [Micro-service Virtualization Demo](https://github.com/aftersound/weave/wiki/Micro-service-Virtualization-Demo)
 
