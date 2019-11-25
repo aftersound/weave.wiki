@@ -315,7 +315,7 @@ http://localhost:8080/beer-sample/brewery?id=21st_amendment_brewery_cafe
 }
 ```
 
-- second service at **/beer-sample/beer** is virtualized/realized
+- second service at **/beer-sample/brewery** is virtualized/realized
 
 #### 2.3. Demo 3: **/beer-sample/brewery/{brewery}/beer/{beer}**
 
@@ -416,7 +416,7 @@ POST: http://localhost:8080/admin/service/metadata/create
 }
 ```
 
-- try the same service request again and it's expected to return a meaningful response as below
+- try the same service request again and it's expected to return a response as below
 
 ```html
 http://localhost:8080/beer-sample/brewery/21st_amendment_brewery_cafe/beer/21a_ipa
@@ -440,7 +440,7 @@ http://localhost:8080/beer-sample/brewery/21st_amendment_brewery_cafe/beer/21a_i
 
 - third service at **/beer-sample/brewery/{brewery}/beer/{beer}** is virtualized/realized
 
-#### 2.4. Demo 4: **/beer-sample/{type}/{beer}**
+#### 2.4. Demo 4: **/beer-sample/{type}/{id}**
 
 - try following service requests and it's expected to return error responses as below
 
