@@ -28,5 +28,7 @@ Contents
 - Extensions
   - [Data Client Factory Components](https://github.com/aftersound/weave/wiki/Data-Client-Factory-Components)
   - [Service Executor Components](https://github.com/aftersound/weave/wiki/Service-Executor-Components)
-- [Micro-service Virtualization Demo](https://github.com/aftersound/weave/wiki/Micro-service-Virtualization-Demo)
+- Demos
+  - [Micro-service Virtualization Demo](https://github.com/aftersound/weave/wiki/Micro-service-Virtualization-Demo)
+  - [Declarative Job Demo](https://github.com/aftersound/weave/wiki/Declarative-Job-Demo)
 
