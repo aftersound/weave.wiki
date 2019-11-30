@@ -40,6 +40,7 @@ https://localhost:8091
 [Weave Docker image](https://hub.docker.com/r/aftersound/weave):bundled-0.0.1-SNAPSHOT has bundled all extension components needed for the demos.
 
 ```shell
+docker pull aftersound/weave:bundled-0.0.1-SNAPSHOT
 docker container run -it -p 8080:8080 aftersound/weave:bundled-0.0.1-SNAPSHOT --name weave-bundled
 ```
 
