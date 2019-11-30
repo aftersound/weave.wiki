@@ -1,6 +1,6 @@
 This wiki documents how to manage service extensions using built-in administration management services, simply focuses on how to do it on single Weave instance at http://localhost:8080.
 
-Service extension libraries are expected to be hosted on repository, typically Maven repository. So let's assume there is a Sonatype Nexus Repository at http://localhost:8081/nexus which has service extension libraries.
+Service extension libraries are expected to be hosted on repository, typically Maven repository. So let's assume there is a Sonatype Nexus Repository at https://oss.sonatype.org/content/repositories/snapshots/ which has service extension libraries.
 
 ## Install a service extension
 
@@ -12,7 +12,7 @@ Service extension libraries are expected to be hosted on repository, typically M
 Following service request will make extension library available on Nexus repository installed on Weave instance.
 
 ```html
-http://localhost:8080/admin/service/extension/install?repository=maven://localhost:8081/nexus/content/repositories/snapshots/&groupId=io.aftersound.weave&artifactId=weave-security-demo&version=0.0.1-SNAPSHOT
+http://localhost:8080/admin/service/extension/install?repository=mavens://oss.sonatype.org/content/repositories/snapshots/&groupId=io.aftersound.weave&artifactId=weave-security-demo&version=0.0.1-SNAPSHOT
 ```
 
 A Jar library which doesn't contain expected Weave service extension(s) won't be installed.
