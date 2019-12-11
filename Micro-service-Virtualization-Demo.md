@@ -122,11 +122,13 @@ POST: http://localhost:8080/admin/service/metadata/create
     },
     "byKey": {
       "keyTemplate": "@{id}",
-      "schemaSelector": "beer",
-      "schemas": {
-        "beer": {
-          "format": "JSON",
-          "schema": "io.aftersound.weave.schema.samples.Beer"
+      "schema": {
+        "selector": "beer",
+        "selections": {
+          "beer": {
+            "format": "JSON",
+            "schema": "io.aftersound.weave.schema.samples.Beer"
+          }
         }
       }
     }
@@ -275,11 +277,13 @@ POST: http://localhost:8080/admin/service/metadata/create
     },
     "byKey": {
       "keyTemplate": "@{id}",
-      "schemaSelector": "brewery",
-      "schemas": {
-        "brewery": {
-          "format": "JSON",
-          "schema": "io.aftersound.weave.schema.samples.Brewery"
+      "schema": {
+        "selector": "brewery",
+        "selections": {
+          "brewery": {
+            "format": "JSON",
+            "schema": "io.aftersound.weave.schema.samples.Brewery"
+          }
         }
       }
     }
@@ -405,11 +409,13 @@ POST: http://localhost:8080/admin/service/metadata/create
         },
         "byKey": {
             "keyTemplate": "@{brewery}-@{beer}",
-            "schemaSelector": "beer",
-            "schemas": {
-                "beer": {
-                    "format": "JSON",
-                    "schema": "io.aftersound.weave.schema.samples.Beer"
+            "schema": {
+                "selector": "beer",
+                "selections": {
+                    "beer": {
+                        "format": "JSON",
+                        "schema": "io.aftersound.weave.schema.samples.Beer"
+                    }
                 }
             }
         }
@@ -502,6 +508,13 @@ POST: http://localhost:8080/admin/service/metadata/create
       "multiValued": false,
       "constraint": {
         "type": "Required"
+      },
+      "validation": {
+        "type": "AllowedValues",
+        "valueSet": [
+          "brewery",
+          "beer"
+        ]
       }
     },
     {
@@ -524,15 +537,17 @@ POST: http://localhost:8080/admin/service/metadata/create
     },
     "byKey": {
       "keyTemplate": "@{id}",
-      "schemaSelector": "@if{type=='brewery'}brewery@else{}beer@end{}",
-      "schemas": {
-        "brewery": {
-          "format": "JSON",
-          "schema": "io.aftersound.weave.schema.samples.Brewery"
-        },
-        "beer": {
-          "format": "JSON",
-          "schema": "io.aftersound.weave.schema.samples.Beer"
+      "schema": {
+        "selector": "@if{type=='brewery'}brewery@else{}beer@end{}",
+        "selections": {
+          "brewery": {
+            "format": "JSON",
+            "schema": "io.aftersound.weave.schema.samples.Brewery"
+          },
+          "beer": {
+            "format": "JSON",
+            "schema": "io.aftersound.weave.schema.samples.Beer"
+          }
         }
       }
     }
