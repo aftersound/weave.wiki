@@ -6,8 +6,8 @@ Contents
 - Frameworks
   - Service Framework
     - [Service Framework Inside Out](https://github.com/aftersound/weave/wiki/Service-Framework-Inside-Out)
-  - Batch Framework
-    - [Batch Framework Inside Out](https://github.com/aftersound/weave/wiki/Batch-Framework-Inside-Out)
+  - Job Framework
+    - [Job Framework Inside Out](https://github.com/aftersound/weave/wiki/Job-Framework-Inside-Out)
     - [Run a Job](https://github.com/aftersound/weave/wiki/Run-a-Job)
 - Administration Management
   - [About Management Functionalities](https://github.com/aftersound/weave/wiki/About-Management-Functionalities)
