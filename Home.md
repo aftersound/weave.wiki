@@ -1,12 +1,15 @@
 
 # What is Weave
 
-A Java-based Declarative Service and Batch Framework, mainly targeting data area, especially [data insight delivery](https://aftersound.github.io/weave/data-insight-delivery-solution).
+A Java-based Declarative Micro-service and Job Framework, mainly targeting engineering productivity and efficiency in big data area, regarding building and operating 
+* data processing jobs
+* data loader jobs
+* micro-services
 
 Weave provides 2 core features,
 
 - micro-service virtualization
-- declarative batch job
+- declarative job
 
 # Frameworks and CAP Component Structure
 Weave has 2 independent frameworks, each built on top of an extensible component structure: [{CONTROL, ACTOR, PRODUCT}](https://aftersound.github.io/weave/control-actor-product-component-structure) (let's called CAP from
