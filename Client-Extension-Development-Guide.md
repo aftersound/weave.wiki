@@ -6,7 +6,7 @@
 
 ### Diagram
 
-![](diagrams/WEAVE-EXTENSION-POINT-CLIENT-FACTORY.png)
+![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-CLIENT-FACTORY.png)
 
 ### Extension Category Name
 
