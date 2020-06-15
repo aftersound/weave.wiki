@@ -6,7 +6,7 @@
 
 ### Diagram
 
-![](diagrams/WEAVE-EXTENSION-POINT-DERIVER.png)
+![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-DERIVER.png)
 
 ### Extension Category Name
 
@@ -14,16 +14,17 @@ param-deriver
 
 ### META-INF Template
 
-META-INF/weave/param-deriver-extensions.json
+META-INF/weave/extensions.json
 
 ```json
-{
-  "category": "param-deriver",
-  "baseType": "io.aftersound.weave.service.request.Deriver",
-  "types": [
-    "Deriver.implementation"
-  ]
-}
+[
+  {
+    "baseType": "io.aftersound.weave.service.request.Deriver",
+    "types": [
+      "Deriver.implementation"
+    ]
+  }
+]
 ```
 
 ### Applicable Scope
