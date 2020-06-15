@@ -3,9 +3,9 @@ Contents
 - [Home](https://github.com/aftersound/weave/wiki)
 - Development Guide
   - [IntelliJ Development Environment](https://github.com/aftersound/weave/wiki/IntelliJ-Development-Environment)
-  - [Client Extension Development Guide](https://github.com/aftersound/weave/wiki/Client-Extension-Development-Guide)
-  - [Codec Extension Development Guide](https://github.com/aftersound/weave/wiki/Codec-Extension-Development-Guide)
-  - [Service Parameter Derivation Extension Development Guide](https://github.com/aftersound/weave/wiki/Service-Parameter-Deriver-Extension-Development-Guide)
+  - [Client Extension](https://github.com/aftersound/weave/wiki/Client-Extension-Development-Guide)
+  - [Codec Extension](https://github.com/aftersound/weave/wiki/Codec-Extension-Development-Guide)
+  - [Service Parameter Deriver Extension](https://github.com/aftersound/weave/wiki/Service-Parameter-Deriver-Extension-Development-Guide)
 - Frameworks
   - Service Framework
     - [Service Framework Inside Out](https://github.com/aftersound/weave/wiki/Service-Framework-Inside-Out)
