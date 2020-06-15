@@ -3,6 +3,8 @@ Contents
 - [Home](https://github.com/aftersound/weave/wiki)
 - Development Guide
   - [IntelliJ Development Environment](https://github.com/aftersound/weave/wiki/IntelliJ-Development-Environment)
+  - Extension Points
+    - [Client Extension Development Guide](https://github.com/aftersound/weave/wiki/Client-Extension-Development-Guide)
 - Frameworks
   - Service Framework
     - [Service Framework Inside Out](https://github.com/aftersound/weave/wiki/Service-Framework-Inside-Out)
