@@ -2,7 +2,7 @@
 
 ### Definition
 
-{ Endpoint, ClientFactory, Client }
+{ Config, ComponentFactory, Object }
 
 ### Diagram
 
