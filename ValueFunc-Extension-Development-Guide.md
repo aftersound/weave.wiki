@@ -2,7 +2,7 @@
 
 ### Definition
 
-{ CodecControl, CodecFactory, Codec }
+{ ValueFuncControl, ValueFuncFactory, ValueFunc }
 
 ### Diagram
 
@@ -10,7 +10,7 @@
 
 ### Extension Category Name
 
-codec-factory
+value-func-factory
 
 ### META-INF Template
 
