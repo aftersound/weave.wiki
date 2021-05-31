@@ -24,7 +24,7 @@ META-INF/weave/extensions.json
       "ComponentFactory.implementation"
     ]
   }
-}
+]
 ```
 
 ### Applicable Scope
