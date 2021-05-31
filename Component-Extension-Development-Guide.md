@@ -6,11 +6,11 @@
 
 ### Diagram
 
-![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-CLIENT-FACTORY.png)
+![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-COMPONENT-FACTORY.png)
 
 ### Extension Category Name
 
-client-factory
+component-factory
 
 ### META-INF Template
 
@@ -19,9 +19,9 @@ META-INF/weave/extensions.json
 ```json
 [
   {
-    "baseType": "io.aftersound.weave.client.ClientFactory",
+    "baseType": "io.aftersound.weave.component.ComponentFactory",
     "types": [
-      "ClientFactory.implementation"
+      "ComponentFactory.implementation"
     ]
   }
 }
@@ -30,16 +30,15 @@ META-INF/weave/extensions.json
 ### Applicable Scope
 
 - services
-- data loaders
-- data processing pipelines
+- data processing jobs and pipelines
 
 ### Description
 
-This extension point allows new database/data storage to be supported. 
+This extension point allows new types of components, such as those could connect with database/data storage systems, to be supported. 
 
-- Endpoint, contains connection parameters to obtain client for target database/data storage system
-- ClientFactory, acts on Endpoint and create client of target database/data storage system
-- Client, client that could talk to target system, created by ClientFactory 
+- ComponentConfig, contains parameters for ComponentFactory to create a component
+- ComponentFactory, acts on ComponentConfig and creates component
+- Component, a component created by ComponentFactory 
 
 ## Component Development Guide
 
