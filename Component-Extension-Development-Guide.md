@@ -57,7 +57,7 @@ make sure the pom asks for packaging jar with dependencies.
 <dependencies>
     <dependency>
         <groupId>io.aftersound.weave</groupId>
-        <artifactId>client-core</artifactId>
+        <artifactId>component-core</artifactId>
         <version>${weave.version}</version>
         <scope>provided</scope>
     </dependency>
@@ -75,7 +75,7 @@ make sure the pom asks for packaging jar with dependencies.
 </dependencies>
 ```
 
-- create a class which extends DataClientFactory, together with facility classes
+- create a class which extends ComponentFactory, together with facility classes
 
 ```java
 package io.xyz.mydb;
@@ -86,12 +86,12 @@ import io.aftersound.weave.dataclient.DataClientRegistry;
 import io.aftersound.weave.dataclient.Endpoint;
 import MyDBClient;
 
-public class MyDBClientFactory extends ClientFactory<MyDBClient> {
+public class MyDBClientFactory extends ComponentFactory<MyDBClient> {
     
     // Must be included
     public static final NamedType<Endpoint> COMPANION_CONTROL_TYPE = NamedType.of(
         "MyDB",
-        Endpoint.class
+        SimpleComponentConfig.class
     );
     
     public static final NamedType<Object> COMPANION_PRODUCT_TYPE = NamedType.of(
@@ -99,17 +99,18 @@ public class MyDBClientFactory extends ClientFactory<MyDBClient> {
         MyDBClient.class
     );
     
-    public MyDBClientFactory(ClientRegistry clientRegistry) {
-        super(clientRegistry);
+    public MyDBClientFactory(ComponentRegistry componentRegistry) {
+        super(componentRegistry);
     }
     
     @Override
-    protected MyDBClient createDataClient(Map<String, String> options) {
-        // create MyDBClient with given options
+    protected MyDBClient createComponent(ComponentConfig componentConfig) {
+        SimpleComponentConfig scc = (SimpleComponentConfig) componentConfig;
+        // create MyDBClient with given options in scc
     }
     
     @Override
-    protected void destroyClient(MyDBClient client) {
+    protected void destroyComponent(MyDBClient client) {
         // shut down client
     }
     
@@ -121,7 +122,7 @@ public class MyDBClientFactory extends ClientFactory<MyDBClient> {
 ```json
 [
   {
-    "baseType": "io.aftersound.weave.client.ClientFactory",
+    "baseType": "io.aftersound.weave.component.ComponentFactory",
     "types": [
       "io.xyz.mydb.MyDBClientFactory"
     ]
