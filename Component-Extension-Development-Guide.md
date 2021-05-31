@@ -81,9 +81,9 @@ make sure the pom asks for packaging jar with dependencies.
 package io.xyz.mydb;
 
 import io.aftersound.weave.common.NamedType;
-import io.aftersound.weave.dataclient.DataClientFactory;
-import io.aftersound.weave.dataclient.DataClientRegistry;
-import io.aftersound.weave.dataclient.Endpoint;
+import io.aftersound.weave.component.ComponentFactory;
+import io.aftersound.weave.component.ComponentRegistry;
+import io.aftersound.weave.component.SimpleComponentConfig;
 import MyDBClient;
 
 public class MyDBClientFactory extends ComponentFactory<MyDBClient> {
@@ -150,17 +150,12 @@ POST: http://WEAVE_INSTANCE:PORT/admin/data-client-config/create
 }
 ```
 - Once Weave service runtime sees this config and it'll call MyDBClientFactory to create an instance of MyDBClient 
-and place it into ClientRegistry. Any ServiceExecutor which understands MyDBClient can get hold of the instance of 
+and place it into ComponentRegistry. Any ServiceExecutor which understands MyDBClient can get hold of the instance of 
 MyDBClient by following code.
 
 ```java
-ClientRegistry dataClientRegistry = managedResources.getResource(
-    ClientRegistry.class.getName(), 
-    ClientRegistry.class
-);
-
 // assume ExecutionControl.myDBClientId is defined for this imagined ExecutionControl
-MyDBClient client = dataClientRegistry.getClient(executionControl.getMyDBClientId());
+MyDBClient client = componentRepository.getComponent(executionControl.getMyDBClientId());
 ```
 
 - once tested, it's good to install it in production Weave deployment
