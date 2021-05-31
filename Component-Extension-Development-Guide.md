@@ -2,7 +2,7 @@
 
 ### Definition
 
-{ Config, ComponentFactory, Object }
+{ Config, ComponentFactory, Component }
 
 ### Diagram
 
