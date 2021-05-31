@@ -150,7 +150,7 @@ POST: http://WEAVE_INSTANCE:PORT/admin/data-client-config/create
 }
 ```
 - Once Weave service runtime sees this config and it'll call MyDBClientFactory to create an instance of MyDBClient 
-and place it into ComponentRegistry. Any ServiceExecutor which understands MyDBClient can get hold of the instance of 
+and place it into ComponentRepository. Any ServiceExecutor which understands MyDBClient can get hold of the instance of 
 MyDBClient by following code.
 
 ```java
