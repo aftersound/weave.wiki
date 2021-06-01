@@ -6,7 +6,7 @@
 
 ### Diagram
 
-![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-CODEC-FACTORY.png)
+![](https://aftersound.github.io/weave/diagrams/WEAVE-EXTENSION-POINT-VALUE-FUNC-FACTORY.png)
 
 ### Extension Category Name
 
@@ -19,9 +19,9 @@ META-INF/weave/extensions.json
 ```json
 [
   {
-    "baseType": "io.aftersound.weave.codec.CodecFactory",
+    "baseType": "io.aftersound.weave.common.ValueFuncFactory",
     "types": [
-      "CodecFactory Implementation"
+      "ValueFuncFactory Implementation"
     ]
   }
 ]
@@ -30,20 +30,15 @@ META-INF/weave/extensions.json
 ### Applicable Scope
 
 - services
-- data loaders
-- data processing pipelines
+- data processing jobs and pipelines
 
 ### Description
 
-CodecFactory is used for data codec, a.k.a, data encoding(serialization) and decoding(deserialization). 
+ValueFunc is used for data encoding/decoding, serialization/deserialization, conversion or transformation. This is more of a facility for services, data loaders, data processing pipelines to use.
 
-This is more of a facility provided to services, data loaders, data processing pipelines to encode/decode data from/to 
-target data containers.
-
-- CodecControl, control which has unique type name and other options
-- CodecFactory, a factory which will act upon CodecControl to create codec as specified
-- Codec, a codec with an encoder that could encode from source to target and a decoder which decode encoded back to 
-source type
+- ValueFuncControl, control which has unique type name and other options
+- ValueFuncFactory, a factory which will act upon ValueFuncControl to create ValueFunc as specified
+- ValueFunc, a func that could process a data value
 
 ## Component Development Guide
 
