@@ -52,7 +52,7 @@ Also make sure the pom asks for packaging jar with dependencies.
 ```xml
 
 <groupId>io.xyz</groupId>
-<artifactId>codec-java-class</artifactId>
+<artifactId>value-func-java-class</artifactId>
 <version>1.0.0</version>
 
 <properties>
@@ -62,7 +62,7 @@ Also make sure the pom asks for packaging jar with dependencies.
 <dependencies>
     <dependency>
         <groupId>io.aftersound.weave</groupId>
-        <artifactId>codec-core</artifactId>
+        <artifactId>schema-core</artifactId>
         <version>${weave.version}</version>
         <scope>provided</scope>
     </dependency>
@@ -186,9 +186,9 @@ public class JavaClassCodecFactory extends CodecControl {
 
 [
   {
-    "baseType": "io.aftersound.weave.codec.CodecFactory",
+    "baseType": "io.aftersound.weave.common.ValueFuncFactory",
     "types": [
-      "io.xyz.codec.JavaClassCodecFactory"
+      "io.xyz.codec.JavaClassSeriFactory"
     ]
   }
 ]
