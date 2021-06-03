@@ -1,9 +1,9 @@
 
 # What is Weave
 
-A Java-based Declarative Micro-service and Job Framework, mainly targeting engineering productivity and efficiency in big data area, regarding building and operating 
-* data processing jobs
-* data loader jobs
+A Java-based Declarative Micro-service and Data Processing Framework, mainly targeting engineering productivity and efficiency in big data area, regarding building and operating 
+* real time data processing jobs
+* light batch data processing jobs
 * micro-services
 
 Weave provides 2 core features,
@@ -27,23 +27,19 @@ Weave defines a set of core concepts in form of CAP. Typically, each of these tr
 Below are the list if extension points, you could follow the links to see what each extension point is designed for and how to develop component implementing the extension point.
 
 * Common Extension Points
-  * [{ Endpoint, ClientFactory, Client }](https://aftersound.github.io/weave/extension-point-client-factory)  
-  * [{ CodecControl, CodecFactory, Codec }](https://aftersound.github.io/weave/extension-point-data-format)
+  * [{ ComponentConfig, ComponentFactory, Component }](https://aftersound.github.io/weave/extension-point-component-factory)  
+  * [{ ValueFuncControl, ValueFuncFactory, ValueFunc }](https://aftersound.github.io/weave/extension-point-value-func)
 
 * Service Specific Extension Points
   * [{ ExecutionControl, ServiceExecutor, Response }](https://aftersound.github.io/weave/extension-point-service-executor)  
   * [{ ParamFields, ParameterProcessor, ParamValueHolders }](https://aftersound.github.io/weave/extension-point-parameter-processor)  
   * [{ Validation, Validator, Messages }](https://aftersound.github.io/weave/extension-point-param-validator)  
-  * [{ DeriveControl, Deriver, List }](https://aftersound.github.io/weave/extension-point-param-deriver)  
   * [{ CacheControl, CacheFactory, Cache }](https://aftersound.github.io/weave/extension-point-cache-factory)  
   * [{ KeyControl, KeyGenerator, Key }](https://aftersound.github.io/weave/extension-point-key-generator)  
-  * [{ AuthenticationControl, Authenticator, Authencation }](https://aftersound.github.io/weave/extension-point-authenticator)  
-  * [{ AuthorizationControl, Authorizer, Authorization }](https://aftersound.github.io/weave/extension-point-authorizer)  
+  * [{ AuthControl, AuthHandler, Auth }](https://aftersound.github.io/weave/extension-point-auth-handler)  
 
-* Batch Specific Extension Points
-  * [{ JobSpec, JobWorker, VOID }](https://aftersound.github.io/weave/extension-point-job-worker)  
-  * [{ FileHandlingControl, FileHandler, VOID }](https://aftersound.github.io/weave/extension-point-file-handler)  
-  * [{ FileFilterControl, FileFilter, VOID }](https://aftersound.github.io/weave/extension-point-file-filter)  
+* Data Processing Extension Points
+  * [{ ProcessorControl, ProcessorFactory, Processor }](https://aftersound.github.io/weave/extension-point-processor)  
 
 # Managed Extensions
 
