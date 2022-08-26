@@ -3,7 +3,7 @@
 
 A Java-based Declarative Micro-service and Data Processing Framework, mainly targeting engineering productivity and efficiency in big data area, regarding building and operating 
 * real time data processing jobs
-* light batch data processing jobs
+* batch data processing jobs
 * micro-services
 
 Weave provides 2 core features,
