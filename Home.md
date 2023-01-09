@@ -32,11 +32,11 @@ Below are the list if extension points, you could follow the links to see what e
 
 * Service Specific Extension Points
   * [{ ExecutionControl, ServiceExecutor, Response }](https://aftersound.github.io/weave/extension-point-service-executor)  
-  * [{ ParamFields, ParameterProcessor, ParamValueHolders }](https://aftersound.github.io/weave/extension-point-parameter-processor)  
   * [{ Validation, Validator, Messages }](https://aftersound.github.io/weave/extension-point-param-validator)  
   * [{ CacheControl, CacheFactory, Cache }](https://aftersound.github.io/weave/extension-point-cache-factory)  
   * [{ KeyControl, KeyGenerator, Key }](https://aftersound.github.io/weave/extension-point-key-generator)  
   * [{ AuthControl, AuthHandler, Auth }](https://aftersound.github.io/weave/extension-point-auth-handler)  
+  * [{ RateLimitControl, RateLimitEvaluator, RateLimitDecision }](https://aftersound.github.io/weave/extension-point-rate-limit-evaluator)  
 
 * Data Processing Extension Points
   * [{ ProcessorControl, ProcessorFactory, Processor }](https://aftersound.github.io/weave/extension-point-processor)  
